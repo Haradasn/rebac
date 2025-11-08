@@ -1,0 +1,31 @@
+{
+  "writes": {
+    "tuple_keys": [
+      {"object": "organization:acme", "relation": "admin", "user": "user:olivia"},
+      {"object": "organization:acme", "relation": "member", "user": "user:olivia"},
+      {"object": "organization:acme", "relation": "member", "user": "group:acme-eng#member"},
+      {"object": "organization:acme", "relation": "member", "user": "group:acme-design#member"},
+
+      {"object": "group:acme-eng", "relation": "member", "user": "user:alice"},
+      {"object": "group:acme-eng", "relation": "member", "user": "user:bob"},
+      {"object": "group:acme-eng", "relation": "manager", "user": "user:carol"},
+      {"object": "group:acme-eng", "relation": "parent", "user": "organization:acme"},
+
+      {"object": "group:acme-design", "relation": "member", "user": "user:diana"},
+      {"object": "group:acme-design", "relation": "member", "user": "user:frank"},
+      {"object": "group:acme-design", "relation": "manager", "user": "user:eric"},
+      {"object": "group:acme-design", "relation": "parent", "user": "organization:acme"},
+
+      {"object": "document:roadmap", "relation": "owner", "user": "user:carol"},
+      {"object": "document:roadmap", "relation": "shared_with_group", "user": "group:acme-eng"},
+      {"object": "document:roadmap", "relation": "parent_org", "user": "organization:acme"},
+
+      {"object": "document:brand", "relation": "direct_viewer", "user": "user:diana"},
+      {"object": "document:brand", "relation": "shared_with_group", "user": "group:acme-design"},
+      {"object": "document:brand", "relation": "parent_org", "user": "organization:acme"},
+
+      {"object": "document:allhands", "relation": "owner", "user": "user:olivia"},
+      {"object": "document:allhands", "relation": "parent_org", "user": "organization:acme"}
+    ]
+  }
+}
